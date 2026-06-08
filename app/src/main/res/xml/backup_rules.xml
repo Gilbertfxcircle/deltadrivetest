@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Persist saved hosts, command history and preferences across backups. -->
+    <include domain="database" path="delta_nettools.db" />
+    <include domain="sharedpref" path="." />
+    <exclude domain="file" path="reports/" />
+</full-backup-content>

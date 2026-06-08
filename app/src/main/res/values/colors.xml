@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Blue Professional palette used by the splash/window theme.
+         The full Material 3 color scheme is defined in Compose (ui/theme). -->
+    <color name="delta_primary">#1565C0</color>
+    <color name="delta_primary_dark">#0D47A1</color>
+    <color name="delta_accent">#42A5F5</color>
+    <color name="delta_background">#F4F8FE</color>
+    <color name="delta_background_dark">#0E1116</color>
+    <color name="delta_icon_background">#1565C0</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

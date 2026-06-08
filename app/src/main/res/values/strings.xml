@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Delta NetTools Pro</string>
+    <string name="company_name">Delta Plax Technologies</string>
+    <string name="footer_powered_by">Powered by Delta Plax Technologies</string>
+
+    <!-- Navigation / sections -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- AdMob (real App ID lives in the manifest placeholder) -->
+    <string name="admob_banner_unit_id">ca-app-pub-5160809355863864/9068473282</string>
+    <!-- Google-provided sample banner unit used automatically in debug builds -->
+    <string name="admob_banner_test_unit_id">ca-app-pub-3940256099942544/6300978111</string>
+    <!-- Google-provided sample rewarded unit used automatically in debug builds -->
+    <string name="admob_rewarded_test_unit_id">ca-app-pub-3940256099942544/5224354917</string>
+
+    <!-- Permission rationale -->
+    <string name="perm_location_rationale">Location permission is required by Android to scan nearby WiFi networks and read SSID/BSSID details.</string>
+</resources>

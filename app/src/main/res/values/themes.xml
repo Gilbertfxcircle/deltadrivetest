@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme used by the window before Compose draws.
+         All in-app styling is handled by the Compose Material 3 theme. -->
+    <style name="Theme.DeltaNetTools" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/delta_background</item>
+        <item name="android:statusBarColor">@color/delta_primary_dark</item>
+        <item name="android:navigationBarColor">@color/delta_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
